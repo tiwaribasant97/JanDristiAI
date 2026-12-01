@@ -1,0 +1,6 @@
+{
+  "name": "NivaranX — Grievance Intelligence",
+  "description": "Public grievance management and civic complaint intelligence dashboard for regional administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
